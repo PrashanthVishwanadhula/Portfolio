@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Prashanth VPC — Frontend Developer</title>
+    <meta
+      name="description"
+      content="Portfolio of Prashanth VPC — Frontend developer building responsive web applications."
+    />
+    <link rel="preconnect" href="https://fonts.gstatic.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- NAV -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#home">Prashanth VPC</a>
+        <nav id="main-nav" class="nav">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#experience">Experience</a>
+          <a href="#education">Education</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <!-- <button id="btn-resume" class="btn btn-outline">Download Resume</button> -->
+
+        <a
+          class="btn btn-outline"
+          id="btn-resume"
+          href="./assets/prashanthvishwanadhula.pdf"
+          download
+          >Download Resume</a
+        >
+
+        <button id="nav-toggle" class="nav-toggle" aria-label="Toggle menu">
+          <span class="hamburger"></span>
+        </button>
+      </div>
+    </header>
+
+    <!-- HERO / LANDING -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <h1 class="hero-title">PRASHANTH VISHWANADHULA</h1>
+          <p class="hero-subtitle">Full Stack Java Developer</p>
+          <p class="hero-intro">
+            I build responsive websites and web applications that are fast,
+            accessible and delightful.
+          </p>
+
+          <div class="hero-ctas">
+            <a class="btn" href="#projects">View My Work</a>
+            <a class="btn btn-outline" href="#contact">Contact Me</a>
+            <a
+              class="btn btn-ghost"
+              id="download-resume"
+              href="./assets/prashanthvishwanadhula.pdf"
+              download
+              >Download Resume</a
+            >
+          </div>
+
+          <ul class="hero-social">
+            <li>
+              <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            </li>
+            <li>
+              <a href="#" aria-label="LinkedIn"
+                ><i class="fab fa-linkedin"></i
+              ></a>
+            </li>
+            <li>
+              <a href="#" aria-label="Instagram"
+                ><i class="fab fa-instagram"></i
+              ></a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="hero-photo">
+          <!-- replace with your professional photo -->
+          <img src="./assets/prashanth(DP).jpeg" alt="Prashanth VPC photo" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <div class="container section-grid">
+        <div class="card about-card">
+          <h2>About Me</h2>
+          <p class="lead">
+            I am a passionate Full Stack Java Developer focused on building
+            accessible, responsive web experiences. I enjoy turning designs into
+            clean, efficient code and learning new technologies.
+          </p>
+
+          <div class="about-meta">
+            <div>
+              <h3>Experience</h3>
+              <p>
+                Completed Internship on building web apps, dashboards and
+                internal tools. Worked with startup and open-source team.
+              </p>
+            </div>
+            <div>
+              <h3>Mission</h3>
+              <p>
+                I strive to improve every day as a developer by learning new
+                technologies, building real projects, and delivering quality
+                digital solutions.
+              </p>
+            </div>
+          </div>
+
+          <h4>What makes me different?</h4>
+          <ul>
+            <li>Strong communication & teamwork</li>
+            <li>Growth mindset — quick learner</li>
+          </ul>
+
+          <div class="personal">
+            <strong>Hobbies:</strong> Photography, chess, open-source. &nbsp;
+            <strong>Languages:</strong> English, Telugu, Hindi.
+          </div>
+        </div>
+
+        <aside class="card profile-card">
+          <img
+            class="profile-photo"
+            src="./assets/prashanth(DP).jpeg"
+            alt="Prashanth professional photo"
+          />
+          <h3>Prashanth VPC</h3>
+          <p class="muted">Full Stack Java Developer</p>
+          <p class="small">Location: Hyderabad, India</p>
+
+          <div class="contact-quick">
+            <a
+              href="mailto:vishwanadhulaprashanthchary@gmail.com"
+              class="email-about"
+              ><i class="fa fa-envelope font-container"></i>
+              <div style="margin-left: 1.1rem">
+                vishwanadhulaprashanthchary@gmail.com
+              </div></a
+            >
+            <a href="#" class="about-phone"
+              ><i class="fa fa-phone"></i> +91-8247017039</a
+            >
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section light">
+      <div class="container">
+        <h2 class="section-title">Skills</h2>
+
+        <div class="skills-grid">
+          <div class="skill-card">
+            <h3>Technical</h3>
+            <ul class="skills-list">
+              <li>HTML5 / Semantic Markup</li>
+              <li>CSS3 / Responsive / Grid & Flexbox</li>
+              <li>JavaScript (ES6+)</li>
+              <li>React / Hooks / Router</li>
+              <li>Bootstrap / Tailwind</li>
+              <li>Oracle/PLSQL</li>
+              <li>Git / CI</li>
+            </ul>
+          </div>
+
+          <div class="skill-card">
+            <h3>Soft Skills</h3>
+            <ul class="skills-list">
+              <li>Communication</li>
+              <li>Teamwork</li>
+              <li>Problem-solving</li>
+              <li>Time management</li>
+              <li>Leadership</li>
+            </ul>
+          </div>
+
+          <div class="skill-card">
+            <h3>Visual</h3>
+            <div class="skill-bar">
+              <label>HTML & CSS</label>
+              <div class="bar"><span style="width: 95%"></span></div>
+            </div>
+            <div class="skill-bar">
+              <label>JavaScript</label>
+              <div class="bar"><span style="width: 85%"></span></div>
+            </div>
+            <div class="skill-bar">
+              <label>React</label>
+              <div class="bar"><span style="width: 80%"></span></div>
+            </div>
+            <div class="skill-bar">
+              <label>PL/SQL</label>
+              <div class="bar"><span style="width: 90%"></span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+      <div class="container">
+        <h2 class="section-title">Projects</h2>
+
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article
+            class="project-card"
+            data-project='{"title":"Bank Management System","tech":["JDBC","JSP","Servlet"],"role":"Solo developer","description":"Bank Management System with JDBC,Servlet,JSP Complete Backend Project","demo":"#","repo":"https://github.com/your/repo1","features":["Add/edit/delete tasks","Filter & search","LocalStorage persistence"]}'
+          >
+            <img src="assets/project1.png" alt="To-Do App screenshot" />
+            <div class="project-body">
+              <h3>Bank Management</h3>
+              <p class="small">Tech: JDBC • Servlet • JSP</p>
+              <div class="project-links">
+                <a href="#" class="btn btn-sm">Live</a>
+                <a
+                  href="https://github.com/your/repo1"
+                  class="btn btn-sm btn-outline"
+                  target="_blank"
+                  >GitHub</a
+                >
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article
+            class="project-card"
+            data-project='{"title":"Weather App","tech":["JavaScript","React","API"],"role":"Frontend","description":"Weather app using OpenWeatherMap API and responsive UI.","demo":"#","repo":"https://github.com/your/repo2","features":["City search","Unit toggle","Forecast charts"]}'
+          >
+            <img src="assets/project2.png" alt="Weather App screenshot" />
+            <div class="project-body">
+              <h3>Weather App</h3>
+              <p class="small">Tech: JS • React • API</p>
+              <div class="project-links">
+                <a href="#" class="btn btn-sm">Live</a>
+                <a
+                  href="https://github.com/your/repo2"
+                  class="btn btn-sm btn-outline"
+                  target="_blank"
+                  >GitHub</a
+                >
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article
+            class="project-card"
+            data-project='{"title":"Food Delivery App","tech":["HTML","CSS","JavaScript"],"role":"UI/Frontend","description":"Food delivery App prototype with product grid and cart interactions.","demo":"#","repo":"https://github.com/your/repo3","features":["Product listing","Cart modal","Responsive layout"]}'
+          >
+            <img
+              src="./assets/Screenshot 2025-12-07 122808.png"
+              alt="Food Delivery App"
+            />
+            <div class="project-body">
+              <h3>Food Delivery App</h3>
+              <p class="small">Tech: HTML5 • CSS • JS</p>
+              <div class="project-links">
+                <a
+                  href="https://prashanthvishwanadhula.github.io/Vijoo/"
+                  class="btn btn-sm"
+                  >Live</a
+                >
+                <a
+                  href="https://github.com/PrashanthVishwanadhula/Vijoo"
+                  class="btn btn-sm btn-outline"
+                  target="_blank"
+                  >GitHub</a
+                >
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECT MODAL (hidden) -->
+    <div id="project-modal" class="modal" aria-hidden="true">
+      <div class="modal-content">
+        <button class="modal-close" aria-label="Close">&times;</button>
+        <div id="modal-body"></div>
+      </div>
+    </div>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="section light">
+      <div class="container">
+        <h2 class="section-title">Experience</h2>
+
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-date">05-Dec-25 — Present</div>
+            <div class="timeline-content">
+              <h3>Frontend Developer — Technex IIT BHU Varanasi</h3>
+              <p>
+                Developed responsive and interactive website components using
+                HTML, CSS, and JavaScript.
+              </p>
+              <ul>
+                <li>
+                  Improved UI/UX for event pages and optimized performance.
+                </li>
+                <li>
+                  Collaborated with the technical team to implement dynamic
+                  features.
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- <div class="timeline-item">
+            <div class="timeline-date">2023 — 2024</div>
+            <div class="timeline-content">
+              <h3>Intern — ABC Solutions</h3>
+              <p>
+                Worked on internal tools, collaborated with backend engineers to
+                integrate APIs.
+              </p>
+              <ul>
+                <li>Created interactive UI components</li>
+                <li>Participated in sprint planning and code reviews</li>
+              </ul>
+            </div>
+          </div> -->
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education" class="section">
+      <div class="container">
+        <h2 class="section-title">Education</h2>
+
+        <div class="education-grid">
+          <div class="edu-card">
+            <h3>B.Tech — Electronics and Communication Engineering</h3>
+            <p class="muted">
+              Vaageswari College Of Engineering — 2021 to 2025
+            </p>
+          </div>
+
+          <div class="edu-card">
+            <h3>Intermediate — MPC</h3>
+            <p class="muted">Trinity Junior College — 2019 to 2021</p>
+            <p class="muted">
+              &nbsp;<strong>grade </strong> &nbsp; — &nbsp; 898%
+            </p>
+          </div>
+
+          <div class="edu-card">
+            <h3>School</h3>
+            <p class="muted">Kids Convent High School — 2017 to 2018</p>
+          </div>
+
+          <div class="edu-card">
+            <h3>Certifications</h3>
+            <ul>
+              <li>JavaScript Course — Technex IIT BHU Varanasi</li>
+              <li>Java Full Stack — Naresh i Technologies</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS (optional) -->
+    <section id="testimonials" class="section light">
+      <div class="container">
+        <h2 class="section-title">Testimonials</h2>
+        <div class="testimonials-grid">
+          <blockquote class="testimonial">
+            <p>
+              "Prashanth delivered polished UI components and communicated
+              clearly throughout the project."
+            </p>
+            <footer>— Shruthi, Project Lead</footer>
+          </blockquote>
+
+          <blockquote class="testimonial">
+            <p>"Fast learner and proactive; very pleasant to work with."</p>
+            <footer>— Arun, Mentor</footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+      <div class="container contact-grid">
+        <div class="card contact-card">
+          <h2>Contact Me</h2>
+          <p class="muted">Want to work together? Send a message.</p>
+
+          <form
+            action="https://api.web3forms.com/submit"
+            method="POST"
+            id="contact-form"
+            class="form"
+          >
+            <input
+              type="hidden"
+              name="access_key"
+              value="004a748c-2d95-4d59-b3b5-ce1731f50ba0"
+            />
+            <label for="name">Name</label>
+            <input
+              id="name"
+              name="name"
+              required
+              type="text"
+              placeholder="Your name"
+            />
+
+            <label for="email">Email</label>
+            <input
+              id="email"
+              name="email"
+              required
+              type="email"
+              placeholder="Enter Your Email"
+            />
+
+            <label for="message">Message</label>
+            <textarea
+              id="message"
+              name="message"
+              required
+              rows="5"
+              style="resize: none"
+              placeholder="Enter message"
+            ></textarea>
+
+            <div class="form-actions">
+              <button type="submit" class="btn">Send Message</button>
+              <button type="reset" class="btn btn-outline">Reset</button>
+            </div>
+
+            <p id="form-status" class="form-status" aria-live="polite"></p>
+          </form>
+        </div>
+
+        <aside class="card contact-info">
+          <h3>Get in touch</h3>
+          <p class="email-card">
+            <i class="fa fa-envelope"></i> &nbsp;
+            vishwanadhulaprashanthchary@gmail.com
+          </p>
+          <p><i class="fa fa-phone"></i> +91-8247017039</p>
+          <p><i class="fa fa-map-marker-alt"></i> Hyderabad, India</p>
+
+          <h4>Quick links</h4>
+          <div class="quick-links">
+            <a
+              class="link mail2"
+              href="https://github.com/PrashanthVishwanadhula"
+              target="_blank"
+              ><i class="fab fa-github"></i> GitHub</a
+            >
+            &nbsp;
+            <a
+              class="link mail2"
+              href="www.linkedin.com/in/prashanthvishwanadhula"
+              target="_blank"
+              ><i class="fab fa-linkedin"></i> LinkedIn</a
+            >
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          © <span id="year"></span> Prashanth VPC — All rights reserved.
+        </div>
+        <div>
+          <a href="mailto:vishwanadhulaprashanthchary@gmail.com" class="mail2"
+            >vishwanadhulaprashanthchary@gmail.com</a
+          >
+          &nbsp; • &nbsp;
+          <a href="#contact" class="mail2">Contact</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
