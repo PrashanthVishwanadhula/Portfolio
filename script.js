@@ -64,6 +64,73 @@ document.addEventListener('DOMContentLoaded', function () {
     if (ev.target === modal) modal.setAttribute('aria-hidden', 'true');
   });
 
+  document.addEventListener('DOMContentLoaded', function () {
+  // Year in footer
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // Mobile nav toggle
+  const navToggle = document.getElementById('nav-toggle');
+  const nav = document.getElementById('main-nav');
+  navToggle && navToggle.addEventListener('click', () => {
+    const expanded = nav.style.display === 'flex';
+    nav.style.display = expanded ? '' : 'flex';
+  });
+
+  // Smooth scroll
+  document.querySelectorAll('a[href^="#"]').forEach(a => {
+    a.addEventListener('click', function (e) {
+      const href = this.getAttribute('href');
+      if (href.length > 1 && document.querySelector(href)) {
+        e.preventDefault();
+        document.querySelector(href).scrollIntoView({ behavior: 'smooth', block: 'start' });
+        if (window.innerWidth < 900) nav.style.display = '';
+      }
+    });
+  });
+
+  // Contact Form — Web3Forms
+  const form = document.getElementById("contact-form");
+  const status = document.getElementById("form-status");
+
+  form.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    status.style.color = "var(--muted)";
+    status.textContent = "Please wait...";
+    const formData = new FormData(form);
+
+    try {
+      const response = await fetch("https://api.web3forms.com/submit", {
+        method: "POST",
+        body: formData
+      });
+      const data = await response.json();
+      if (data.success) {
+        status.style.color = "lightgreen";
+        status.textContent = "✓ Message Sent Successfully!";
+        form.reset();
+      } else {
+        status.style.color = "red";
+        status.textContent = "❌ Error: " + data.message;
+      }
+    } catch (err) {
+      status.style.color = "red";
+      status.textContent = "❌ Network Error: " + err.message;
+    }
+  });
+
+  // Resume button
+  document.getElementById('btn-resume').addEventListener('click', () => {
+    const a = document.createElement('a');
+    a.href = 'assets/prashanthvishwanadhula.pdf';
+    a.download = 'Prashanth_VPC_Resume.pdf';
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+  });
+});
+
+
+  /*
   // Contact form - simple client-side validation + faux send
   const form = document.getElementById('contact-form');
   const status = document.getElementById('form-status');
@@ -98,7 +165,7 @@ document.addEventListener('DOMContentLoaded', function () {
     document.body.appendChild(a);
     a.click();
     a.remove();
-  });
+  }); */
 
   // helpers
   function validateEmail(email) {

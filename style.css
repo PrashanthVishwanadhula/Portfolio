@@ -153,7 +153,19 @@ body{
 .form input, .form textarea{width:100%; padding:.6rem; border-radius:8px; border:1px solid rgba(255,255,255,0.04); background:transparent; color:var(--text); margin-bottom:.6rem}
 .form .form-actions{display:flex; gap:.6rem; align-items:center}
 .form-status{color:var(--muted); margin-top:.6rem}
-
+/*  */
+.form input, .form textarea {
+  width: 100%;
+  padding: .6rem;
+  border-radius: 8px;
+  border: 1px solid rgba(255,255,255,0.04);
+  background: transparent;
+  color: var(--text);
+  margin-bottom: .6rem;
+}
+.form .form-actions { display: flex; gap: .6rem; align-items: center; }
+.form-status { color: var(--muted); margin-top: .6rem; }
+/*  */
 /* footer */
 .site-footer{padding:1rem 0; border-top:1px solid rgba(255,255,255,0.02); margin-top:2rem}
 .footer-grid{display:flex; justify-content:space-between; gap:1rem; align-items:center}
